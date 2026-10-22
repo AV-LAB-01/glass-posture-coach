@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="mrbd-web-app-capable" content="yes">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <title>Glass Posture Coach</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <header class="header">
+      <div class="title">POSTURE</div>
+      <div class="clock" id="clock">--:--</div>
+    </header>
+
+    <div class="row">
+      <span class="row-label">INTERVAL</span>
+      <div class="btn-group" id="interval-group">
+        <button class="btn" data-int="15">15m</button>
+        <button class="btn selected" data-int="30">30m</button>
+        <button class="btn" data-int="45">45m</button>
+        <button class="btn" data-int="60">60m</button>
+      </div>
+    </div>
+
+    <div class="row">
+      <span class="row-label">QUIET</span>
+      <div class="btn-group" id="quiet-group">
+        <button class="btn selected" data-quiet="night">Night 23-07</button>
+        <button class="btn" data-quiet="evening">Evening 22-08</button>
+        <button class="btn" data-quiet="none">None</button>
+      </div>
+    </div>
+
+    <div class="cue">
+      <div class="cue-text" id="cue-text" aria-live="polite">Tap START to begin posture reminders.</div>
+      <div class="countdown" id="countdown">00:00</div>
+      <div class="progress"><span id="progress"></span></div>
+      <div class="quiet-badge" id="quiet-badge"></div>
+    </div>
+
+    <div class="row">
+      <button class="btn accent" id="start-btn">START</button>
+      <button class="btn outline" id="reset-btn">RESET</button>
+    </div>
+
+    <div class="row" id="demo-controls" hidden>
+      <span class="row-label">SIMULATION</span>
+      <button class="btn" id="advance-btn">Advance 5 min</button>
+      <button class="btn" id="night-btn">Jump to 23:00</button>
+      <button class="btn" id="day-btn">Jump to 12:00</button>
+    </div>
+
+    <div class="panel">
+      <div class="panel-title">RECENT CUE FIRES</div>
+      <ul class="history" id="history"></ul>
+    </div>
+
+    <footer>
+      <div class="disclaimer">General wellness reminders, not medical advice. Not a medical device. No camera/mic in V1. State stays on your device.</div>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+  <script src="ui.js"></script>
+</body>
+</html>

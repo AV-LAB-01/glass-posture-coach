@@ -1,0 +1,1 @@
+{"demo": "none", "notes": "M1: interval scheduler + cue cards + quiet hours PWA (600x600 HUD, Space=PAUSE/START, Escape=RESET, interval+quiet presets, BroadcastChannel av-glass ping/pong, localStorage persist). Tests: 20/20.", "stage": "V1", "updated": "2026-10-07", "version": 1}
