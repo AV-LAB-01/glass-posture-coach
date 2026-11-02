@@ -1,0 +1,47 @@
+{
+ "HERO": "a simple seated figure glyph with a straight spine line",
+ "items": [
+  {
+   "id": "ui-figure",
+   "group": "ui",
+   "w": 1024,
+   "h": 1024,
+   "prompt": "The seated figure glyph, upright. Glanceable green-accent HUD over real life, calm and sparse, one idea per card; minimal monochrome HUD: white text and luminous green line glyphs on a dark translucent panel, 2 px strokes and large shapes that read at arm's length on a 600×600 additive glasses display, floating over the wearer's real first-person view. Single subject centred on a plain black background, palette panel #111827, text #FFFFFF, green #34D399, dim #64748B. Lighting: natural light of the real scene, HUD self-lit with a faint glow. 1024×1024. For the Posture P0 build, ui set."
+  },
+  {
+   "id": "ui-stretch-cards",
+   "group": "ui",
+   "w": 1344,
+   "h": 768,
+   "prompt": "Four stretch cue cards: neck, shoulders, back, wrists. Glanceable green-accent HUD over real life, calm and sparse, one idea per card; minimal monochrome HUD: white text and luminous green line glyphs on a dark translucent panel, 2 px strokes and large shapes that read at arm's length on a 600×600 additive glasses display, floating over the wearer's real first-person view. Full-bleed composition, palette panel #111827, text #FFFFFF, green #34D399, dim #64748B. Lighting: natural light of the real scene, HUD self-lit with a faint glow. 1344×768. For the Posture P0 build, ui set."
+  },
+  {
+   "id": "ui-check-in",
+   "group": "ui",
+   "w": 1024,
+   "h": 1024,
+   "prompt": "Check-in glyph with three faces. Glanceable green-accent HUD over real life, calm and sparse, one idea per card; minimal monochrome HUD: white text and luminous green line glyphs on a dark translucent panel, 2 px strokes and large shapes that read at arm's length on a 600×600 additive glasses display, floating over the wearer's real first-person view. Single subject centred on a plain black background, palette panel #111827, text #FFFFFF, green #34D399, dim #64748B. Lighting: natural light of the real scene, HUD self-lit with a faint glow. 1024×1024. For the Posture P0 build, ui set."
+  },
+  {
+   "id": "ui-interval",
+   "group": "ui",
+   "w": 1024,
+   "h": 1024,
+   "prompt": "Interval timer ring. Glanceable green-accent HUD over real life, calm and sparse, one idea per card; minimal monochrome HUD: white text and luminous green line glyphs on a dark translucent panel, 2 px strokes and large shapes that read at arm's length on a 600×600 additive glasses display, floating over the wearer's real first-person view. Single subject centred on a plain black background, palette panel #111827, text #FFFFFF, green #34D399, dim #64748B. Lighting: natural light of the real scene, HUD self-lit with a faint glow. 1024×1024. For the Posture P0 build, ui set."
+  },
+  {
+   "id": "store-lifestyle",
+   "group": "store",
+   "w": 768,
+   "h": 1344,
+   "prompt": "Person at a home desk wearing glasses, sitting tall. Glanceable green-accent HUD over real life, calm and sparse, one idea per card; minimal monochrome HUD: white text and luminous green line glyphs on a dark translucent panel, 2 px strokes and large shapes that read at arm's length on a 600×600 additive glasses display, floating over the wearer's real first-person view. Full-bleed composition, palette panel #111827, text #FFFFFF, green #34D399, dim #64748B. Lighting: natural light of the real scene, HUD self-lit with a faint glow. 768×1344. For the Posture P0 build, store set."
+  },
+  {
+   "id": "ui-break-done",
+   "group": "ui",
+   "w": 1024,
+   "h": 1024,
+   "prompt": "Break done tick. Glanceable green-accent HUD over real life, calm and sparse, one idea per card; minimal monochrome HUD: white text and luminous green line glyphs on a dark translucent panel, 2 px strokes and large shapes that read at arm's length on a 600×600 additive glasses display, floating over the wearer's real first-person view. Single subject centred on a plain black background, palette panel #111827, text #FFFFFF, green #34D399, dim #64748B. Lighting: natural light of the real scene, HUD self-lit with a faint glow. 1024×1024. For the Posture P0 build, ui set."
+  }
+ ]
+}
