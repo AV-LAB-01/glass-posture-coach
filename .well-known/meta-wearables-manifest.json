@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "name": "Glass Posture Coach",
+  "description": "Timed posture cue cards in a HUD with quiet hours. Wellness only.",
+  "appearance": {
+    "theme_color": "#111827",
+    "icon": {
+      "src": "icon-192.png",
+      "type": "monochrome"
+    }
+  }
+}
